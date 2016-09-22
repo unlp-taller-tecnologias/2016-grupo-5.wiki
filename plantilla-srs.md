@@ -30,20 +30,40 @@ El documento finalizado no debería contener ninguno de los párrafos de ayuda.
 ## 2.1. Perspectiva del producto
 > Esta sección describe las características generales del producto de software a desarrollar
 
+**Se trata de un producto diseñado para funcionar de manera totalmente independiente a otros sistemas. No forma parte de un sistema mayor.**
+
 ## 2.2. Funcionalidad del producto
 > Esta sección describe las funcionalidades en general del producto de software a desarrollar
+
+**El sistema permitirá incorporar nuevos insumos, como así también modificar, eliminar y listar los insumos existentes.
+El stock de los insumos se modificará de forma automática cuando se realicen ingresos y egresos, pero permitirá al usuario modificarlo de forma manual. También se informará al usuario cuando un insumo quede con stock crítico.
+El sistema permitirá llevar un registro de los pedidos realizados desde los distintos sectores, y de los pedidos realizados a un proveedor.
+El usuario podrá realizar listados sobre los insumos existentes, los pedidos  hechos desde los sectores, los pedidos hechos a proveedores, y también podrá visualizar estadísticas de entrada y salida de insumos.
+El usuario podrá agregar y modificar proveedores, como así también agregar y modificar sectores.**
 
 ## 2.3. Características de los usuarios
 > Esta sección especifica los perfiles, formación y actividades de los usuarios que utilizarán la aplicación
 
+**Tipo de usuario:** Administrador  
+**Formación:**       
+**Actividades:**     Podrá utilizar todas las funcionalidades que permite realizar el sistema. 
+
 ## 2.4. Restricciones
 > Esta sección contiene cualquier restricción o aclaración técnica o relacionada con el proceso de desarrollo que valga la pena aclarar (interacción con otro sistema, tecnología específica a utilizar, etc)
+
+**El sistema será desarrollado con el lenguaje de programación PHP (utilizando framework Symfony versión 2.8). Para la gestión de la base de datos se utilizará MySQL. Para el diseño del lado del cliente se utilizará Bootstrap.
+Debe ejecutarse en navegadores web, sin necesidad de tener acceso a internet, que soporten PHP 5.6 HTML 5 y CSS 3.
+El sistema puede ejecutarse en cualquier sistema operativo.**
 
 ## 2.5. Suposiciones y dependencias
 > Esta sección contiene cualquier suposición que sea necesario asumir para asegurar que el desarrollo y la puesta en producción no tenga problemas. Por ejemplo se pueden mencionar los requisitos que debe tener el hardware donde se ejecutará el sistema y el hecho de que la infraestructura de hardware deberá estar disponible al momento de la instalación
 
+**Para el correcto funcionamiento del sistema, se deberá poseer un servidor web que tenga instalado HTTP Apache 2.4 y navegadores que soporten la versión utilizada de PHP.**
+
 ## 2.6. Evolución previsible del sistema
 > Esta sección contiene información sobre futuras mejoras que quedan por fuera del proyecto actual pero que pueden ser integradas mas adelante
+
+**El sistema está desarrollado de forma tal que se puedan agregar funcionalidades en un futuro.**
 
 # 3. Requisitos específicos
 
