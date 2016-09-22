@@ -33,7 +33,31 @@ El documento finalizado no debería contener ninguno de los párrafos de ayuda.
 **Se trata de un producto diseñado para funcionar de manera totalmente independiente a otros sistemas. No forma parte de un sistema mayor.**
 
 ## 2.2. Funcionalidad del producto
-> Esta sección describe las funcionalidades en general del producto de software a desarrollar
+
+ - El sistema permitirá incorporar nuevos insumos.
+ - El sistema permitirá modificar insumos existentes.
+ - El sistema permitirá eliminar insumos existentes.
+ - El sistema permitirá ver listados los insumos existentes.
+
+ - El sistema permitirá registrar el envío de insumos desde el lugar de trabajo, hasta alguno de los sectores.
+
+ - El sistema permitirá realizar pedidos de insumos a un proveedor.
+ - El sistema permitirá cargar insumos correspondientes a un pedido hecho a un proveedor .
+
+ - El sistema permitirá modificar de forma manual el stock de un insumos.
+
+ - El sistema permitirá agregar proveedores.
+ - EL sistema permitirá modificar proveedores.
+ - El sistema permitirá agregar sectores.
+
+ - El sistema permitirá listar los pedidos hechos desde los sectores.
+ - El sistema permitirá listar los pedidos hechos a proveedores.
+ - El sistema permitirá modificar los pedidos hechos a proveedores.
+
+ - El sistema permitirá cerrar los pedidos hechos a proveedores.
+ - El sistema permitira ver estadistica de entrada y salida de insumos.
+ - El sistema indicara cuando un un articulo quede con stock critico.
+ - El sistema modificara automáticamente el stock de los insumos.
 
 **El sistema permitirá incorporar nuevos insumos, como así también modificar, eliminar y listar los insumos existentes.
 El stock de los insumos se modificará de forma automática cuando se realicen ingresos y egresos, pero permitirá al usuario modificarlo de forma manual. También se informará al usuario cuando un insumo quede con stock crítico.
@@ -70,8 +94,20 @@ El sistema puede ejecutarse en cualquier sistema operativo.**
 ## 3.1. Requisitos funcionales
 > Esta sección contiene el listado de los requisitos funcionales del proyecto. Cada requisito debe estar codificado con el prefijo ```RQF-``` y un valor numérico incremental.
 
- - **[RQF-001]** - [Descripción del requisito funcional]
- - **[RQF-002]** - [Descripción del requisito funcional]
+ - **[RQF-001]** - El sistema permitira incorporar nuevos insumos a los ya pre cargados, q serviran para ser referenciado en los futuros envios y pedidos.
+ - **[RQF-002]** - El sistema permitirá modificar insumos existentes, esto nos permitira cambiar el stock actual, minimo, ideal y el nombre de cualquier insumo, en caso de ser necesario.
+ - **[RQF-003]** - El sistema permitirá eliminar insumos existentes, los insumos podran ser eliminados parcialmente, ya no apareceran en los listados de insumos, pero seran conservados para referenciar estadisticas pasadas.
+ - **[RQF-004]** - El sistema permitirá ver listados los insumos existentes, el listado mostrara elnombre del producto junto a su codigo, stock actual, stock minimo y stock ideal.
+
+ - **[RQF-005]** - El sistema permitirá registrar el envío de insumos desde el lugar de trabajo, hasta alguno de los sectores, en estos envios se registraran el sector a donde van, el responsable del sector, y la lista de insumos q hayan sido requeridos, junto a la cantida enviada de cada insumo.
+
+ - **[RQF-006]** - El sistema permitirá realizar pedidos de insumos a un proveedor, en los pedidos se deberan especificar el proveedor al q se realiza el pedido, una lista de insumos con la cantidad necesitada de cada uno.
+ - **[RQF-007]** - El sistema permitirá cargar insumos correspondientes a un pedido hecho a un proveedor, como la cantidad de productos recividos de los proveedores puede ser distinta a la solicitada, se permitira registrar la cantidad de productos recivida en el pedido correspondientes, ya creados con anterioridad.
+
+ - **[RQF-008]** - El sistema permitirá modificar de forma manual el stock de un insumos, sepodra modificar el stock actual de cualquier insumo.
+
+ - **[RQF-009]** - El sistema permitirá agregar proveedores, sera necesario registrar el nombre del proveedor, una descripcion e informacion de contacto.
+ - **[RQF-010]** - [Descripción del requisito funcional]
  - **[RQF-003]** - [Descripción del requisito funcional]
 
 ## 3.2. Requisitos no funcionales
