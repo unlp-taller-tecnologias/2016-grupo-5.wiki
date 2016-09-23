@@ -50,11 +50,10 @@ El documento finalizado no debería contener ninguno de los párrafos de ayuda.
  - EL sistema permitirá modificar proveedores.
  - El sistema permitirá agregar sectores.
 
- - El sistema permitirá listar los pedidos hechos desde los sectores.
+ - El sistema permitirá listar los pedidos enviados a los sectores.
  - El sistema permitirá listar los pedidos hechos a proveedores.
- - El sistema permitirá modificar los pedidos hechos a proveedores.
-
  - El sistema permitirá cerrar los pedidos hechos a proveedores.
+
  - El sistema permitira ver estadistica de entrada y salida de insumos.
  - El sistema indicara cuando un un articulo quede con stock critico.
  - El sistema modificara automáticamente el stock de los insumos.
@@ -94,21 +93,29 @@ El sistema puede ejecutarse en cualquier sistema operativo.**
 ## 3.1. Requisitos funcionales
 > Esta sección contiene el listado de los requisitos funcionales del proyecto. Cada requisito debe estar codificado con el prefijo ```RQF-``` y un valor numérico incremental.
 
- - **[RQF-001]** - El sistema permitira incorporar nuevos insumos a los ya pre cargados, q serviran para ser referenciado en los futuros envios y pedidos.
- - **[RQF-002]** - El sistema permitirá modificar insumos existentes, esto nos permitira cambiar el stock actual, minimo, ideal y el nombre de cualquier insumo, en caso de ser necesario.
- - **[RQF-003]** - El sistema permitirá eliminar insumos existentes, los insumos podran ser eliminados parcialmente, ya no apareceran en los listados de insumos, pero seran conservados para referenciar estadisticas pasadas.
- - **[RQF-004]** - El sistema permitirá ver listados los insumos existentes, el listado mostrara elnombre del producto junto a su codigo, stock actual, stock minimo y stock ideal.
+ - **[RQF-001]** - El sistema permitirá incorporar nuevos insumos a los ya precargados, que servirán para ser referenciados en los futuros envíos y pedidos.
+ - **[RQF-002]** - El sistema permitirá modificar insumos existentes, esto nos permitirá cambiar el stock actual, minimo, ideal y el nombre de cualquier insumo, en caso de ser necesario.
+ - **[RQF-003]** - El sistema permitirá eliminar insumos existentes, los insumos podrán ser eliminados parcialmente, ya no aparecerán en los listados de insumos, pero serán conservados para referenciar estadísticas pasadas.
+ - **[RQF-004]** - El sistema permitirá ver listados los insumos existentes, el listado mostrara el nombre del producto junto a su código, stock actual, stock mínimo y stock ideal.
 
- - **[RQF-005]** - El sistema permitirá registrar el envío de insumos desde el lugar de trabajo, hasta alguno de los sectores, en estos envios se registraran el sector a donde van, el responsable del sector, y la lista de insumos q hayan sido requeridos, junto a la cantida enviada de cada insumo.
+ - **[RQF-005]** - El sistema permitirá registrar el envío de insumos desde el lugar de trabajo, hasta alguno de los sectores, en estos envíos se registraran el sector a donde van, el responsable del sector, y la lista de insumos q hayan sido requeridos, junto a la cantidad enviada de cada insumo.
 
- - **[RQF-006]** - El sistema permitirá realizar pedidos de insumos a un proveedor, en los pedidos se deberan especificar el proveedor al q se realiza el pedido, una lista de insumos con la cantidad necesitada de cada uno.
- - **[RQF-007]** - El sistema permitirá cargar insumos correspondientes a un pedido hecho a un proveedor, como la cantidad de productos recividos de los proveedores puede ser distinta a la solicitada, se permitira registrar la cantidad de productos recivida en el pedido correspondientes, ya creados con anterioridad.
+ - **[RQF-006]** - El sistema permitirá realizar pedidos de insumos a un proveedor, en los pedidos se deberán especificar el proveedor al q se realiza el pedido, una lista de insumos con la cantidad necesitada de cada uno.
+ - **[RQF-007]** - El sistema permitirá cargar insumos correspondientes a un pedido hecho a un proveedor, como la cantidad de productos recibidos de los proveedores puede ser distinta a la solicitada, se permitirá registrar la cantidad de productos recibida en el pedido correspondientes, ya creados con anterioridad.
 
- - **[RQF-008]** - El sistema permitirá modificar de forma manual el stock de un insumos, sepodra modificar el stock actual de cualquier insumo.
+ - **[RQF-008]** - El sistema permitirá modificar de forma manual el stock de un insumos, se podrá modificar el stock actual de cualquier insumo.
 
- - **[RQF-009]** - El sistema permitirá agregar proveedores, sera necesario registrar el nombre del proveedor, una descripcion e informacion de contacto.
- - **[RQF-010]** - [Descripción del requisito funcional]
- - **[RQF-003]** - [Descripción del requisito funcional]
+ - **[RQF-009]** - El sistema permitirá agregar proveedores, sera necesario registrar el nombre del proveedor, una descripción e información de contacto.
+ - **[RQF-010]** - EL sistema permitirá modificar proveedores, se podrán modificar cualquiera de los datos pertenecientes a un proveedor existente.
+ - **[RQF-011]** - El sistema permitirá agregar sectores, sera necesario registrar el nombre del del sector, una descripción y una lista de responsables del mismo.
+
+ - **[RQF-012]** - El sistema permitirá listar los pedidos enviados a los sectores, se mostrara un listado con el nombre del sector al que fue enviado el pedido, el responsable q solicito el envío, la fecha y hora del envío, y la opción de acceder a los detalles del mismo, para ver los insumos enviados juntos a su cantidad.
+ - **[RQF-013]** - El sistema permitirá listar los pedidos hechos a proveedores, se mostrara un listado con el nombre del proveedor, la fecha del pedido, si el pedido fue cerrado o esta pendiente, y la opción de acceder a el detalle, donde se verán los insumos involucrados, la cantidad solicitada, y recibida(en caso de que el pedido este cerrado) de cada insumo.
+ - **[RQF-014]** - El sistema permitirá cerrar los pedidos hechos a proveedores, se podrá abrir un pedido realizado a un proveedor (no cerrado) y se podrá completarla cantidad recibida de cada insumo solicitado. 
+
+ - **[RQF-011]** - El sistema permitirá ver estadística de entrada y salida de insumos, sera necesario indicar un rango de fechas y un insumo en especial, el sistema mostrara estadísticas sobre la entrada y la salida  hacia los sectores de dicho insumo
+ - **[RQF-011]** - El sistema indicara cuando un un articulo quede con stock critico, el sistema poseerá un indicador en la interfaz principal q advertirá sobre la existencia de productos por debajo del stock mínimo, se podrá acceder a el detalle para ver q productos están por debajo del stock mínimo, y su stock.
+ - **[RQF-011]** - El sistema modificara automáticamente el stock de los insumos, frente a cualquier operación que requiera una salida o entrada de insumos.
 
 ## 3.2. Requisitos no funcionales
 > Esta sección contiene el listado de los requisitos no funcionales del proyecto. Cada requisito debe estar codificado con el prefijo ```RQN-``` y un valor numérico incremental.
