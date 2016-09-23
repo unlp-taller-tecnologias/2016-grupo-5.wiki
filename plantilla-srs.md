@@ -58,12 +58,6 @@ El documento finalizado no debería contener ninguno de los párrafos de ayuda.
  - El sistema indicara cuando un un articulo quede con stock critico.
  - El sistema modificara automáticamente el stock de los insumos.
 
-**El sistema permitirá incorporar nuevos insumos, como así también modificar, eliminar y listar los insumos existentes.
-El stock de los insumos se modificará de forma automática cuando se realicen ingresos y egresos, pero permitirá al usuario modificarlo de forma manual. También se informará al usuario cuando un insumo quede con stock crítico.
-El sistema permitirá llevar un registro de los pedidos realizados desde los distintos sectores, y de los pedidos realizados a un proveedor.
-El usuario podrá realizar listados sobre los insumos existentes, los pedidos  hechos desde los sectores, los pedidos hechos a proveedores, y también podrá visualizar estadísticas de entrada y salida de insumos.
-El usuario podrá agregar y modificar proveedores, como así también agregar y modificar sectores.**
-
 ## 2.3. Características de los usuarios
 > Esta sección especifica los perfiles, formación y actividades de los usuarios que utilizarán la aplicación
 
