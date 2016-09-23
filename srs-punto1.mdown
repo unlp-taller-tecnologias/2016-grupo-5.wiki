@@ -1,0 +1,30 @@
+# Especificación de requisitos de software
+**Proyecto: Sistema de Gestión de Insumos - Hospital San Martín**
+
+# 1. Introducción
+El siguiente documento contiene información detallada respecto del sistema gestión de insumos para el Hospital San Martín. Se trata de un documento informativo en el cual se detalla específicamente cada aspecto del sistema en cuestión.
+
+## 1.1. Propósito
+Se ha redactado éste documento pensando principalmente que sirva cada una de sus partes para guiar al lector tanto experto como inexperto en el ámbito informático. Se intenta que el lector pueda resolver cualquier duda tocante al sistema usando éste documento.
+
+## 1.2. Alcance
+> Esta sección especifica el alcance del documento, es decir, a qué perfil de lector está dirigido y la cobertura temática del mismo
+
+## 1.3. Personal involucrado
+> Esta sección define el personal involucrado en el desarrollo del documento y el proyecto de software en general
+
+## 1.4. Definiciones acrónimos y abreviaturas
+> Esa sección contiene definiciones de términos técnicos o específicos del dominio para evitar ambig&uuml;edades
+
+## 1.5. Referencias
+> Esta sección contiene referencias a otros documentos o bibliografía relacionada. Un ejemplo es la referencia al estándar IEE 830.
+
+## 1.6. Resumen
+> Esta sección contiene un resumen del contenido del documento
+
+# 2. Descripción general
+
+## 2.1. Perspectiva del producto
+> Esta sección describe las características generales del producto de software a desarrollar
+
+**Se trata de un producto diseñado para funcionar de manera totalmente independiente a otros sistemas. No forma parte de un sistema mayor.**
