@@ -44,9 +44,9 @@ El documento finalizado no debería contener ninguno de los párrafos de ayuda.
 
  - Envío de insumos a sectores del hospital: Es la operación que representa el despacho de un conjunto de insumos a otro sector del hospital. El sistema registra el envío y, en la misma instancia, descuenta el stock de cada uno de los insumos detallados en tal envío, en la cantidad correspondiente a la informada para cada uno.
 
- - Pedido de insumos a un proveedor: Es la operación que representa en dos intancias, la recepción de insumos desde algún proveedor. EL sistema registra el pedido de un conjunto de insumos, con determinadas cantidades pedidas para cada uno y, en una segunda instancia, registra, para el mismo pedido, las cantidades recibidas de cada insumo (las cuales podrían o no ser diferentes a las cantidades pedidas).
+ - Pedido de insumos a un proveedor: Es la operación que representa en dos instancias, la recepción de insumos desde algún proveedor. EL sistema registra el pedido de un conjunto de insumos, con determinadas cantidades pedidas para cada uno y, en una segunda instancia, registra, para el mismo pedido, las cantidades recibidas de cada insumo (las cuales podrían o no ser diferentes a las cantidades pedidas).
 
- - Cierre de un pedido: Es la operación en la cual, al recibir físicamente un pedido hecho con anterioridad y ya registrado en el sistema, se modifican las cantidades recibidas de cada insumos datallado en el pedido. Se confirma la operación para que el sistema registre el movimiento, que representa un aumento en el stock de cada insumo correspondiente a las cantidades recibidas de cada uno.
+ - Cierre de un pedido: Es la operación en la cual, al recibir físicamente un pedido hecho con anterioridad y ya registrado en el sistema, se modifican las cantidades recibidas de cada insumos detallado en el pedido. Se confirma la operación para que el sistema registre el movimiento, que representa un aumento en el stock de cada insumo correspondiente a las cantidades recibidas de cada uno.
 
  - Stock Crítico: Representa el estado de un insumo, en el cual su stock actual es menor al stock mínimo.
 
@@ -95,27 +95,37 @@ El documento finalizado no debería contener ninguno de los párrafos de ayuda.
 ## 2.2. Funcionalidad del producto
 
  - El sistema permitirá incorporar nuevos insumos.
+
  - El sistema permitirá modificar insumos existentes.
+
  - El sistema permitirá eliminar insumos existentes.
+
  - El sistema permitirá ver listados los insumos existentes.
 
  - El sistema permitirá registrar el envío de insumos desde el lugar de trabajo, hasta alguno de los sectores.
 
  - El sistema permitirá realizar pedidos de insumos a un proveedor.
+
  - El sistema permitirá cargar insumos correspondientes a un pedido hecho a un proveedor .
 
  - El sistema permitirá modificar de forma manual el stock de un insumos.
 
  - El sistema permitirá agregar proveedores.
+
  - EL sistema permitirá modificar proveedores.
+
  - El sistema permitirá agregar sectores.
 
  - El sistema permitirá listar los pedidos enviados a los sectores.
+
  - El sistema permitirá listar los pedidos hechos a proveedores.
+
  - El sistema permitirá cerrar los pedidos hechos a proveedores.
 
- - El sistema permitira ver estadistica de entrada y salida de insumos.
+ - El sistema permitirá ver estadística de entrada y salida de insumos.
+
  - El sistema indicara cuando un un articulo quede con stock critico.
+
  - El sistema modificara automáticamente el stock de los insumos.
 
 ## 2.3. Características de los usuarios
@@ -143,7 +153,7 @@ El sistema puede ejecutarse en cualquier sistema operativo.**
 ## 3.1. Requisitos funcionales
 
  - **[RQF-001]** - El sistema permitirá incorporar nuevos insumos a los ya precargados, que servirán para ser referenciados en los futuros envíos y pedidos.
- - **[RQF-002]** - El sistema permitirá modificar insumos existentes, esto nos permitirá cambiar el stock actual, minimo, ideal y el nombre de cualquier insumo, en caso de ser necesario.
+ - **[RQF-002]** - El sistema permitirá modificar insumos existentes, esto nos permitirá cambiar el stock actual, mínimo, ideal y el nombre de cualquier insumo, en caso de ser necesario.
  - **[RQF-003]** - El sistema permitirá eliminar insumos existentes, los insumos podrán ser eliminados parcialmente, ya no aparecerán en los listados de insumos, pero serán conservados para referenciar estadísticas pasadas.
  - **[RQF-004]** - El sistema permitirá ver listados los insumos existentes, el listado mostrará el nombre de los insumos junto a su código, stock actual, stock mínimo y stock ideal.
 
