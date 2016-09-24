@@ -3,6 +3,7 @@ El documento finalizado no debería contener ninguno de los párrafos de ayuda.
 
 # Especificación de requisitos de software
 **Proyecto: NOMBRE+DEL+PROYECTO**
+
 **Proyecto: Sistema de Gestión de Insumos - Hospital "San Martín"**
 
 # 1. Introducción
