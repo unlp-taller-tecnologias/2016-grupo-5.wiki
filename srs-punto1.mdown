@@ -3,15 +3,25 @@
 
 # 1. Introducción
 El siguiente documento contiene información detallada respecto del sistema gestión de insumos para el Hospital San Martín. Se trata de un documento informativo en el cual se detalla específicamente cada aspecto del sistema en cuestión.
+Usted podrá guiarse a través de las distintas secciones para encontrar información de su interés de manera precisa.
 
 ## 1.1. Propósito
-Se ha redactado éste documento pensando principalmente que sirva cada una de sus partes para guiar al lector tanto experto como inexperto en el ámbito informático. Se intenta que el lector pueda resolver cualquier duda tocante al sistema usando éste documento.
+Se intenta que el lector pueda resolver cualquier duda o problema tocante al sistema usando éste documento. Cualquier cuestión relacionada con el funcionamiento del sistema, su propósito original y diseño, buscará ser explicada de manera relativamente profunda, con el fin de que el lector entienda y tenga en su poder información suficiente para usar el sistema y satisfacer cualquier necesidad que surga de tal uso.
 
 ## 1.2. Alcance
-> Esta sección especifica el alcance del documento, es decir, a qué perfil de lector está dirigido y la cobertura temática del mismo
+El presente documento fue realizado pensando en la provisión de información precisa acerca de los insumos que el sector cardiología del hospital San Martín tiene físicamente en su poder y almacena y distribuye a distintos sectores del mismo hospital. Asi también se busca facilitar la información de los pedidos a proveedores que de tales insumos que se hace; y los envíos de insumos a sectores del mismo hospital.
+
+Además se pretende suministrar información pertinente al stock de dichos insumos de manera exacta y automática.
 
 ## 1.3. Personal involucrado
-> Esta sección define el personal involucrado en el desarrollo del documento y el proyecto de software en general
+Las personas trabajando en éste documento son: 
+Amaro Darchez
+Leandro Chorolque
+Milton Sosa
+Ricardo Gamarra
+
+Del sector cardiología del hospital San Martín
+Dr. Luis Medesani
 
 ## 1.4. Definiciones acrónimos y abreviaturas
 > Esa sección contiene definiciones de términos técnicos o específicos del dominio para evitar ambig&uuml;edades
