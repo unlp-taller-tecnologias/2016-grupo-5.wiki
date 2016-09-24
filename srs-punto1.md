@@ -9,7 +9,7 @@
 **Se intenta que el lector pueda resolver cualquier duda o problema tocante al sistema usando éste documento. Cualquier cuestión relacionada con el funcionamiento del sistema, su propósito original y diseño, buscará ser explicada de manera relativamente profunda, con el fin de que el lector entienda y tenga en su poder información suficiente para usar el sistema y satisfacer cualquier necesidad que surga de tal uso.**
 
 ## 1.2. Alcance
-**El presente documento fue realizado pensando en la provisión de información precisa acerca de los insumos que el sector "cardiología" del hospital "San Martín" tiene físicamente en su poder y almacena y distribuye a distintos sectores del mismo hospital. Así también se busca facilitar la información de los pedidos de insumos a proveedores que se realizan; y los envíos de insumos a sectores del mismo hospital.**
+**El presente documento fue realizado pensando en la provisión de información precisa acerca de los insumos que el sector "cardiología" del hospital "San Martín" tiene físicamente en su poder y almacena y distribuye a distintos sectores del mismo hospital. Así también se busca facilitar la información de los pedidos de insumos a proveedores que se realizan; y los envíos de insumos a sectores del mismo hospital.**      
 **Además se pretende suministrar información pertinente al stock de dichos insumos de manera exacta y automática.**
 
 ## 1.3. Personal involucrado
