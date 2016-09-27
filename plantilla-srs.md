@@ -58,7 +58,7 @@ El documento finalizado no debería contener ninguno de los párrafos de ayuda.
 
  - MySQL: Sistema de gestión de bases de datos.
 
- - Bootstrap: Framework para diseño de sitios y aplicaciones web.
+ - AdminLTE: Framework para diseño de sitios y aplicaciones web.
 
  - Navegador Web: Programa que permite el acceso a la web, interpretando la información de distintos tipos de archivos y sitios web para que estos puedan ser visualizados. 
  
@@ -136,7 +136,7 @@ El documento finalizado no debería contener ninguno de los párrafos de ayuda.
 
 ## 2.4. Restricciones
 
-**El sistema será desarrollado con el lenguaje de programación PHP (utilizando framework Symfony versión 2.8). Para la gestión de la base de datos se utilizará MySQL. Para el diseño del lado del cliente se utilizará Bootstrap.
+**El sistema será desarrollado con el lenguaje de programación PHP (utilizando framework Symfony versión 2.8 - 3). Para la gestión de la base de datos se utilizará MySQL. Para el diseño del lado del cliente se utilizará AdminLTE.
 Debe ejecutarse en navegadores web, sin necesidad de tener acceso a internet, que soporten PHP 5.6 HTML 5 y CSS 3.
 El sistema puede ejecutarse en cualquier sistema operativo.**
 
@@ -179,8 +179,11 @@ El sistema puede ejecutarse en cualquier sistema operativo.**
 ## 3.2. Requisitos no funcionales
 > Esta sección contiene el listado de los requisitos no funcionales del proyecto. Cada requisito debe estar codificado con el prefijo ```RQN-``` y un valor numérico incremental.
 
- - **[RQN-001]** - [Descripción del requisito no funcional]
- - **[RQN-002]** - [Descripción del requisito no funcional]
- - **[RQN-003]** - [Descripción del requisito no funcional]
-
-
+ - **[RQN-001]** - El sistema debera ser capaz de funcionar con o sin una conexión a internet
+ - **[RQN-002]** - El sistema debera consumir menos de 500 MB de RAM
+ - **[RQN-003]** - El sistema deberá ser web y funcionara sobre un navegador.
+ - **[RQN-004]** - La interfaz de usuario será responsive y se garantizara su correcta visualización para navegadores web que soporten HTML5, CSS3 y JavaScript.
+ - **[RQN-005]** - El idioma del sistema deberá estar en español, como única lengua
+ - **[RQN-006]** - Para el funcionamiento del sistema no se necesitara mas que una computadora con moderados recursos.
+ - **[RQN-007]** - El sistema deberá tener una disponibilidad del 99.99% cuando el usuario intente utilizarlo.
+ - **[RQN-008]** - Todas las funcionalidades del sistema debe responder al usuario en menos de 7 segundos.
