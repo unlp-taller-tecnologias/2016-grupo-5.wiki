@@ -4,15 +4,15 @@
 
 # 1. Introducción
 
-El siguiente documento contiene información detallada respecto del sistema gestión de insumos para el Hospital "San Martín". Se trata de un documento informativo en el cual se detalla específicamente cada aspecto del sistema a desarrollar.   
+El presente documento contiene información detallada respecto del sistema de gestión de insumos para el Hospital "San Martín". Se trata de un documento informativo en el cual se detalla específicamente cada aspecto del sistema a desarrollar.   
 
 ## 1.1. Propósito
 
-El presente documento tiene propósito clarificar y especificar el funcionamiento del sistema a desarrollar.
+El objetivo principal del documento consiste en clarificar y especificar el funcionamiento del sistema a desarrollar.
 
 ## 1.2. Alcance
 
-El presente documento tiene como alcance especificar las funcionalidades que dispondrá  el sistema a desarrollar como así también sus restricciones.
+El presente documento tiene como alcance especificar las funcionalidades que dispondrá el sistema a desarrollar como así también sus restricciones.
 
 ## 1.3. Personal involucrado
 
@@ -22,32 +22,32 @@ Las personas trabajando en éste documento son:
  - Milton Sosa
  - Ricardo Gamarra
 
-Las personas trabajando en el sector "cardiología" del hospital "San Martín" son:
+Las personas responsables de validar y corroborar las especificaciones del sistema son:
  - Dr. Luis Medesani
 
 ## 1.4. Definiciones acrónimos y abreviaturas
 
- - Sistema: Usamos éste término para referirnos a "sistema de software", herramienta informática diseñada para resolver una problemática particular, adaptada al dominio del problema.
+ - Sistema: Usamos éste término para referirnos a "sistema de software", herramienta informática diseñada para resolver una problemática particular adaptada al dominio del problema.
 
- - Insumo: Cada uno de los productos que el sector "cardiología", del hospital "San Martín", usa y desea gestionar mediante el sistema.
+ - Insumo: Cada uno de los productos que el sector "cardiología" del hospital "San Martín" usa y desea gestionar mediante el sistema.
 
- - Envío de insumos a sectores del hospital: Es la operación que representa el despacho de un conjunto de insumos a otro sector del hospital. El sistema registra el envío y, en la misma instancia, descuenta el stock de cada uno de los insumos detallados en tal envío, en la cantidad correspondiente a la informada para cada uno.
+ - Envío de insumos a sectores del hospital: Es la operación que representa el despacho de un conjunto de insumos a otro sector del hospital.
 
- - Pedido de insumos a un proveedor: Es la operación que representa en dos instancias, la recepción de insumos desde algún proveedor. EL sistema registra el pedido de un conjunto de insumos, con determinadas cantidades pedidas para cada uno y, en una segunda instancia, registra, para el mismo pedido, las cantidades recibidas de cada insumo (las cuales podrían o no ser diferentes a las cantidades pedidas).
+ - Pedido de insumos a un proveedor: Es la operación que representa el pedido de un conjunto de insumos a un proveedor. 
 
- - Cierre de un pedido: Es la operación en la cual, al recibir físicamente un pedido hecho con anterioridad y ya registrado en el sistema, se modifican las cantidades recibidas de cada insumos detallado en el pedido. Se confirma la operación para que el sistema registre el movimiento, que representa un aumento en el stock de cada insumo correspondiente a las cantidades recibidas de cada uno.
+ - Cierre de un pedido: Es la operación que se produce al recibir físicamente un pedido de insumos a un proveedor.
 
- - Stock Crítico: Representa el estado de un insumo, en el cual su stock actual es menor al stock mínimo.
+ - Stock Crítico: Representa el estado de un insumo en el cual su stock actual es menor al stock mínimo.
 
- - Php:Lenguaje de programación de uso general. Diseñado originalmente para el desarrollo web de contenido dinámico.
+ - Php: Lenguaje de programación de uso general. Diseñado originalmente para el desarrollo web de contenido dinámico.
 
- - Framework: Estructura conceptual y tecnológica de soporte definido, que puede servir de base para la organización y desarrollo de software.   
+ - Framework: Estructura conceptual y tecnológica de soporte definido que puede servir de base para la organización y desarrollo de software.   
 
  - Symfony: Framework diseñado para optimizar el desarrollo de aplicaciones web.  
 
  - MySQL: Sistema de gestión de bases de datos.
 
- - Navegador Web: Programa que permite el acceso a la web, interpretando la información de distintos tipos de archivos y sitios web para que estos puedan ser visualizados.
+ - Navegador Web: Programa que permite el acceso y visualización de contenido WEB de manera amigable para el usuario.
 
  - HTML: Lenguaje de marcado para la elaboración de páginas web.
 
@@ -67,13 +67,13 @@ Las personas trabajando en el sector "cardiología" del hospital "San Martín" s
 
 ## 1.5. Referencias
 
-  - Norma IEEE 830.
+ - https://standards.ieee.org/findstds/standard/830-1998.html
 
 ## 1.6. Resumen
 
 El presente documento contiene información detallada acerca del sistema de gestión de insumos para el sector "Cardiología" del hospital "San Martín".
 
-Contiene un listado con cada una de las funcionalidades que abarca el sistema. Además, se detallan las características de los usuarios que podrán acceder al mismo.
+Contiene un listado de cada una de las funcionalidades que brindará el sistema a desarrollar. Además, se detallan las características de los usuarios que podrán acceder al mismo.
 
 # 2. Descripción general
 
@@ -83,7 +83,7 @@ Se trata de un producto diseñado para funcionar de manera totalmente independie
 
 ## 2.2. Funcionalidad del producto
 
-El sistema se desarrollara con el propósito de proveer información precisa acerca de los insumos que el sector "cardiología" del hospital "San Martín" utiliza, almacena y distribuye a distintos sectores internos. Así también se busca facilitar la información de los pedidos de insumos a proveedores,  los envíos de insumos a sectores internos, como así también suministrar información sobre el historial del consumo de los insumos.
+El sistema se desarrollará con el propósito de proveer información precisa acerca de los insumos que el sector "cardiología" del hospital "San Martín" utiliza, almacena y distribuye a distintos sectores internos. Así también se busca facilitar la información de los pedidos de insumos a proveedores,  los envíos de insumos a sectores internos, como así también suministrar información sobre el historial del consumo de los insumos.
 
 ## 2.3. Características de los usuarios
 
@@ -92,62 +92,63 @@ Actividades: Podrá utilizar todas las funcionalidades que permite realizar el s
 
 ## 2.4. Restricciones
 
-El sistema solo se podrá ejecutarse en navegadores web, con soporte a HTML5 y CSS3. Será desarrollado con el lenguaje de programación PHP (utilizando framework Symfony).
+El sistema solo podrá ejecutarse en navegadores web, con soporte de HTML5 y CSS3. Será desarrollado con el lenguaje de programación PHP (utilizando framework Symfony).
 
 El sistema puede ejecutarse en cualquier sistema operativo.
 
 ## 2.5. Suposiciones y dependencias
 
-Para la puesta en funcionamiento del sistema se requerira la existencia de una computadora, la cual debera constar con un sistema operativo, windows >= 7 o Ubuntu >= 15.
-El sistema tendra como dependencia un
+Para la puesta en funcionamiento del sistema se requerirá la existencia de una computadora la cual debera contar con un sistema operativo igualo superior Windows 7 o Ubuntu 15.
 
 ## 2.6. Evolución previsible del sistema
 
-El sistema está desarrollado de forma tal que se puedan agregar funcionalidades en un futuro.
+El sistema estará desarrollado de forma tal que se puedan agregar funcionalidades en un futuro.
 
 # 3. Requisitos específicos
 
 ## 3.1. Requisitos funcionales
 
  - [RQF-001] - El sistema permitirá incorporar nuevos insumos.
- 	Sera necesario registrar: nombre, stock actual, stock minimo y stock ideal.
+ 	Sera necesario registrar: nombre, stock actual, stock mínimo y stock ideal.
  - [RQF-002] - El sistema permitirá modificar insumos existentes.
 	Modificar insumos nos permitirá cambiar el stock actual, stock mínimo, stock ideal y el nombre de cualquier insumo, en caso de ser necesario.
- - [RQF-003] - El sistema permitirá eliminar insumos existentes.
- 	Los insumos podrán ser eliminados parcialmente, ya no aparecerán en los listados de insumos, pero serán conservados para referenciar estadísticas pasadas.
- - [RQF-004] - El sistema permitirá ver listados los insumos existentes.
+ - [RQF-003] - El sistema permitirá desactivar insumos existentes.
+ 	Los insumos ya no aparecerán en los listados de insumos, pero serán conservados para referenciar estadísticas pasadas.
+ - [RQF-004] - El sistema permitirá Activar insumos.
+ 	El sistema permitirá visualizar un listado con los insumos desactivados y una opcion para activarlos.
+ - [RQF-005] - El sistema permitirá ver listados de los insumos existentes.
  	El listado mostrará el nombre de los insumos junto a su código, stock actual, stock mínimo y stock ideal.
- - [RQF-005] - El sistema permitirá registrar el envío de insumos.
- 	En éstos envíos se registrarán el sector a donde se dirigen, el responsable del sector, y la lista de insumos que hayan sido requeridos, junto a la cantidad enviada de cada insumo.
- - [RQF-006] - El sistema permitirá emitir pedidos de insumos.
- 	En los pedidos a emitir, se deberán especificar: el proveedor al que se realiza el pedido y una lista de insumos con la cantidad que se necesita de cada uno.
- - [RQF-007] - El sistema permitirá cerrar un pedido.
- 	Para cerrar un pedido sera necesario registrar la cantidad dne cada insumos recibida de los proveedores, correspondientes a el pedido emitido correspondiente al RQF-007.
- - [RQF-008] - El sistema permitirá modificar de forma manual el stock de un insumos.
- - [RQF-009] - El sistema permitirá agregar proveedores.
+ - [RQF-006] - El sistema permitirá registrar el envío de insumos a un sector.
+ 	Se registrará el sector a donde se dirigen los insumos, el responsable del sector, y la lista de insumos y cantidades que hayan sido requeridos.
+ - [RQF-007] - El sistema permitirá emitir pedidos de insumos a un proveedor.
+ 	Se deberá especificar: el proveedor al que se realiza el pedido y una lista de insumos con la cantidad que se necesita de cada uno.
+ - [RQF-008] - El sistema permitirá cerrar un pedido de insumos a un proveedor.
+ 	Para cerrar un pedido sera necesario registrar la cantidad de cada insumo recibida físicamente del proveedor.
+ - [RQF-009] - El sistema permitirá modificar de forma ágil el stock actual de un conjunto de insumos.
+ - [RQF-010] - El sistema permitirá agregar proveedores.
  	Sera necesario registrar el nombre del proveedor, una descripción e información de contacto.
- - [RQF-010] - EL sistema permitirá modificar proveedores.
+ - [RQF-011] - El sistema permitirá modificar proveedores.
  	Se podrá modificar cualquier dato perteneciente a un proveedor existente.
- - [RQF-011] - EL sistema permitirá eliminar proveedores.
+ - [RQF-012] - El sistema permitirá eliminar proveedores.
 	 Los proveedores se eliminaran parcialmente, ya no se podrán referenciar en futuros pedidos, pero aparecerán en los registros históricos de pedidos ya realizados.
- - [RQF-012] - El sistema permitirá agregar sectores.
+ - [RQF-013] - El sistema permitirá agregar sectores.
 	 Sera necesario registrar el nombre del del sector, una descripción y una lista de responsables del mismo.
- - [RQF-013] - EL sistema permitirá modificar sectores.
+ - [RQF-014] - EL sistema permitirá modificar sectores.
 	Se podrá modificar cualquier dato perteneciente a un sector existente.
- - [RQF-014] - EL sistema permitirá eliminar sectores.
+ - [RQF-015] - EL sistema permitirá eliminar sectores.
  	Los sectores se eliminaran parcialmente, ya no se podrán referenciar en futuros envíos, pero aparecerán en los registros históricos de envíos ya realizados.
- - [RQF-015] - El sistema permitirá listar los pedidos enviados a los sectores.
- 	Se mostrara un listado con el nombre del sector al que fue enviado el pedido, el responsable que solicito el envío, la fecha y hora del envío, y la opción de acceder a los detalles del mismo, para ver los insumos enviados juntos a su cantidad.
- - [RQF-016] - El sistema permitirá listar los pedidos hechos a proveedores.
- 	Se mostrara un listado con el nombre del proveedor, la fecha del pedido, si el pedido fue cerrado o esta pendiente, y la opción de 	acceder a el detalle, donde se verán los insumos involucrados, la cantidad solicitada, y recibida(en caso de que el pedido este cerrado) de cada insumo.
- - [RQF-017] - El sistema permitirá visualizar estadística de envíos y pedidos entre un rango de fechas dado.
- - [RQF-018] - El sistema permitirá visualizar una lista con los insumos que se encuentren por debajo del stock minimo.
- - [RQF-019] - EL sistema emitirá alertas de stock critico.
- 	Estas alertas surgirán luego de registrar un envío (RQF-005) y en caso de que alguno de los insumos haya quedado por debajo del stock mínimo.
- - [RQF-020] - El sistema modificará automáticamente el stock de los insumos.
- 	El stock de los insumos sera modificado automáticamente tanto en los envíos (RQF-005) como en los pedidos (RQF-006).
+ - [RQF-016] - El sistema permitirá listar los envíos a otros sectores.
+ 	Se mostrará un listado con el nombre del sector al que fue enviado el pedido, el responsable que solicito el envío, la fecha y hora del envío, y la opción de acceder a los detalles del mismo, para ver los insumos enviados junto a su cantidad.
+ - [RQF-017] - El sistema permitirá listar los pedidos realizados a proveedores.
+ 	Se mostrará un listado con el nombre del proveedor, la fecha del pedido, si el pedido fue cerrado o esta pendiente, y la opción de 	acceder al detalle, donde se verán los insumos involucrados, la cantidad solicitada y recibida(en caso de que el pedido esté cerrado) de cada insumo.
+ - [RQF-018] - El sistema permitirá visualizar estadística de envíos y pedidos entre un rango de fechas especificado.
+ - [RQF-019] - El sistema permitirá visualizar una lista con los insumos que se encuentren por debajo del stock mínimo.
+ - [RQF-020] - EL sistema emitirá alertas de stock crítico.
+ 	Estas alertas surgirán luego de registrar un envío (RQF-006) y en caso de que alguno de los insumos haya quedado por debajo del stock mínimo.
+ - [RQF-021] - El sistema modificará automáticamente el stock de los insumos.
+ 	El stock de los insumos será modificado automáticamente tanto en los envíos (RQF-006) como en los pedidos (RQF-007).
 
 ## 3.2. Requisitos no funcionales
 
  - [RQN-001] - El idioma del sistema deberá estar en español, como única lengua.
- - [RQN-002] - Se garantizara el correcto funcionamiento del sistema sobre los navegadores: Google Chrome versión 37 o superior, Firefox versión 27 o superior.
+ - [RQN-002] - Se garantizará el correcto funcionamiento del sistema sobre los navegadores: Google Chrome versión 37 o superior, Firefox versión 27 o superior.
