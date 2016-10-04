@@ -110,8 +110,9 @@ El sistema está desarrollado de forma tal que se puedan agregar funcionalidades
 ## 3.1. Requisitos funcionales
 
  - [RQF-001] - El sistema permitirá incorporar nuevos insumos.
+ 	Sera necesario registrar: nombre, stock actual, stock minimo y stock ideal.
  - [RQF-002] - El sistema permitirá modificar insumos existentes.
-	Modificar insumos nos permitirá cambiar el stock actual, mínimo, ideal y el nombre de cualquier insumo, en caso de ser necesario.
+	Modificar insumos nos permitirá cambiar el stock actual, stock mínimo, stock ideal y el nombre de cualquier insumo, en caso de ser necesario.
  - [RQF-003] - El sistema permitirá eliminar insumos existentes.
  	Los insumos podrán ser eliminados parcialmente, ya no aparecerán en los listados de insumos, pero serán conservados para referenciar estadísticas pasadas.
  - [RQF-004] - El sistema permitirá ver listados los insumos existentes.
@@ -121,7 +122,7 @@ El sistema está desarrollado de forma tal que se puedan agregar funcionalidades
  - [RQF-006] - El sistema permitirá emitir pedidos de insumos.
  	En los pedidos a emitir, se deberán especificar: el proveedor al que se realiza el pedido y una lista de insumos con la cantidad que se necesita de cada uno.
  - [RQF-007] - El sistema permitirá cerrar un pedido.
- 	Para cerrar un pedido sera necesario registrar la cantidad de cada insumos recibida de los proveedores, correspondientes a el pedido emitido correspondiente al RQF-007.
+ 	Para cerrar un pedido sera necesario registrar la cantidad dne cada insumos recibida de los proveedores, correspondientes a el pedido emitido correspondiente al RQF-007.
  - [RQF-008] - El sistema permitirá modificar de forma manual el stock de un insumos.
  - [RQF-009] - El sistema permitirá agregar proveedores.
  	Sera necesario registrar el nombre del proveedor, una descripción e información de contacto.
