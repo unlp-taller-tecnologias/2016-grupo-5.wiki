@@ -1,0 +1,28 @@
+
+# Documento de diseño - Casos de uso
+
+## UC-001 - Visualizar estadisticas de envios y pedidos
+
+### Descripción
+
+ Este caso de uso permite al usuario visualizar estadisticas en un grafico lineal, de envios.
+
+### Precondiciones
+
+
+
+### Secuencia normal
+
+
+
+### Postcondiciones
+
+
+### Excepciones
+
+#### Excepción paso 1
+ Si DESCRIPCIÓN_DE_LA_EXCEPCIÓN
+
+
+### Observaciones
+

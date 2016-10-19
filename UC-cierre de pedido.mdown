@@ -1,0 +1,36 @@
+
+# Documento de diseño - Casos de uso
+
+## UC-001 - Cierre de pedido
+
+### Descripción
+
+ Este caso de uso permite al usuario cerrar un pedido realizado a un proveedor, completando un formulario con la cantidad recibida de cada producto detallado en el pedido.
+
+### Precondiciones
+
+ - El usuario debe estar logueado.
+ - El pedido debe haber sido abierto con anterioridad.
+
+### Secuencia normal
+
+ 1. El usuario selecciona un pedido de la lista.
+ 2. El sistema muestra la informacion del pedido (datos completados al abrir el pedido) y un formulario para completar con la cantidad recivida por cada insumo.
+ 3. El usuario completa el formulario y lo envia.
+ 4. El sistema valida los datos y guarda el pedido.
+
+### Postcondiciones
+ - El sistema obtiene un nuevo pedido cerrado.
+
+### Excepciones
+
+#### Excepción paso 1
+ Si el valor de la cantidad recivida del insumo es superior a la pedida con anterioridad.
+
+ 1. El sistema emite un mensaje de alerta y resetea el formulario.
+ 3. El caso queda sin efecto.
+
+### Observaciones
+
+> Los campos de insumos recividos sin completar, tomaran el valor 0 por defecto.
+
