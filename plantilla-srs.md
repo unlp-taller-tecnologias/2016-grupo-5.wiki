@@ -161,7 +161,7 @@ Se mostrará un listado con el nombre del sector al que fue enviado el pedido, e
 ### [RQF-017] - El sistema permitirá listar los pedidos realizados a proveedores.
 Se mostrará un listado con el nombre del proveedor, la fecha del pedido, si el pedido fue cerrado o está pendiente, y la opción de acceder al detalle, donde se verán los insumos involucrados, la cantidad solicitada y recibida (en caso de que el pedido esté cerrado) de cada insumo.
 
-### [RQF-018] - El sistema permitirá visualizar estadísticas de envíos y pedidos entre un rango de fechas especificado.
+### [RQF-018] - El sistema permitirá visualizar estadísticas de envíos entre un rango de fechas especificado.
 
 ### [RQF-019] - El sistema permitirá visualizar una lista con los insumos que se encuentren por debajo del stock mínimo.
 
@@ -170,7 +170,6 @@ Estas alertas surgirán luego de registrar un envío (RQF-006) y en caso de que 
 
 ### [RQF-021] - El sistema modificará automáticamente el stock de los insumos.
 El stock de los insumos será modificado automáticamente tanto en los envíos (RQF-006) como en los pedidos (RQF-007).
->>>>>>> 84d0384fb0f14867e9c09011d5a473750b9b50eb
 
 ## 3.2. Requisitos no funcionales
 
