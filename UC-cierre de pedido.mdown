@@ -33,4 +33,3 @@
 ### Observaciones
 
 > Los campos de insumos recividos sin completar, tomaran el valor 0 por defecto.
-

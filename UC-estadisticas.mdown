@@ -1,28 +1,25 @@
 
 # Documento de diseño - Casos de uso
 
-## UC-001 - Visualizar estadisticas de envios y pedidos
+## UC-003 - Visualisacion de estadísticas
 
 ### Descripción
 
- Este caso de uso permite al usuario visualizar estadisticas en un grafico lineal, de envios.
+ Este caso de uso permite al usuario ver las estadisticas del consumo de insumos en un periodo de tiempo
 
 ### Precondiciones
 
-
+ - El usuario debe estar logueado.
 
 ### Secuencia normal
 
-
+ 1. El usuario selecciona un o mas insumo de la lista, un rango de fechas y envia.
+ 2. El sistema valida la informacion ingresada y la procesa.
+ 3. El sistema muestra la informacion del consumo (datos de los distintos envios a sectores) en forma grafica.
 
 ### Postcondiciones
-
-
-### Excepciones
-
-#### Excepción paso 1
- Si DESCRIPCIÓN_DE_LA_EXCEPCIÓN
-
+ - El usuario obtiene un grafico con la informacion del consumo de un insumo en un periodo determinado
 
 ### Observaciones
 
+> Los campos de insumos recividos sin completar, tomaran el valor 0 por defecto.

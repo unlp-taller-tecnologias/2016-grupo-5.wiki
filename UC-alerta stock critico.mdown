@@ -1,0 +1,26 @@
+
+# Documento de diseño - Casos de uso
+
+## UC-004 - Ver Insumos con Stock Critico
+
+### Descripción
+
+ Este caso de uso permite al usuario ver los productos que se encuentran con stock critico
+
+### Precondiciones
+
+ - El usuario debe estar logueado.
+
+### Secuencia normal
+
+ 1. El usuario selecciona el icono de alertas de stock criticos
+ 2. El sistema muestra un listado con los productos que se encuentren con stock critico con su stock actual
+
+### Postcondiciones
+- El usuario obtiene un listado de productos con stock critico
+
+### Excepciones
+
+### Observaciones
+
+> Los campos de insumos recividos sin completar, tomaran el valor 0 por defecto.
