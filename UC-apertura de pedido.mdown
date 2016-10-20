@@ -1,0 +1,25 @@
+
+# Documento de diseño - Casos de uso
+
+## UC-001 - Apertura de pedido
+
+### Descripción
+
+ Este caso de uso permite al usuario Abrir un pedido para un proveedor, completando un formulario con el proveedor al que se solicitara, las insumos que se nesecitan y la cantidad de los mismo.
+
+### Precondiciones
+
+ - El usuario debe estar logueado.
+
+### Secuencia normal
+
+ 1. El sistema genera un formulario con tuplas de insumos pre cargados(nombre, cantidad solicitada), muestra un selector con insumos (para agregar en caso de que no se hayan generado automaticamente), la opcion para eliminar tuplas de insumos y un generador de pdf. 
+ 2. El usuario modifica los valores, elimina y agrega productos segun su conveniencia. Envia el formulario
+ 3. El sistema valida los datos y guarda el pedido.
+
+### Postcondiciones
+ - El sistema obtiene un nuevo pedido abierto.
+
+### Observaciones
+
+> Los campos de insumos recividos sin completar, tomaran el valor 0 por defecto.

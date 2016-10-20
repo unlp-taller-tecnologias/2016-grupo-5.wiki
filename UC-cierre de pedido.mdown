@@ -1,7 +1,7 @@
 
 # Documento de diseño - Casos de uso
 
-## UC-001 - Cierre de pedido
+## UC-002 - Cierre de pedido
 
 ### Descripción
 
@@ -33,4 +33,3 @@
 ### Observaciones
 
 > Los campos de insumos recividos sin completar, tomaran el valor 0 por defecto.
-
