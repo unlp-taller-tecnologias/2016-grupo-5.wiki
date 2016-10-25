@@ -1,1 +1,0 @@
-[Mockups](https://github.com/unlp-taller-tecnologias/2016-grupo-5/wiki/Mockups.png)
