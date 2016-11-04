@@ -14,12 +14,8 @@
 ### Secuencia normal
 
  1. El usuario selecciona un o mas insumo de la lista, un rango de fechas y envia.
- 2. El sistema valida la informacion ingresada y la procesa.
- 3. El sistema muestra la informacion del consumo (datos de los distintos envios a sectores) en forma grafica.
+ 2. El sistema muestra la informacion del consumo (datos de los distintos envios a sectores) en forma grafica.
 
 ### Postcondiciones
  - El usuario obtiene un grafico con la informacion del consumo de un insumo en un periodo determinado
 
-### Observaciones
-
-> Los campos de insumos recividos sin completar, tomaran el valor 0 por defecto.
